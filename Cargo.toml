@@ -1,0 +1,12 @@
+[workspace]
+members = ["crates/upscale-core", "crates/aero-upscale-app"]
+resolver = "2"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+
+# Keep the pixel loops usable in debug builds too.
+[profile.dev.package.upscale-core]
+opt-level = 3

@@ -1,0 +1,19 @@
+[package]
+name = "aero-upscale-app"
+version = "1.0.0"
+edition = "2021"
+
+[[bin]]
+name = "aero-upscale"
+path = "src/main.rs"
+
+[dependencies]
+upscale-core = { path = "../upscale-core" }
+eframe = "0.29"
+egui = "0.29"
+rfd = "0.15"
+
+image = { version = "0.25", default-features = false, features = ["png"] }
+
+[build-dependencies]
+winres = "0.1"

@@ -1,0 +1,11 @@
+[package]
+name = "upscale-core"
+version = "1.0.0"
+edition = "2021"
+
+[dependencies]
+rayon = "1.10"
+# Both ort crates are pinned: later release candidates change the API.
+# load-dynamic means no native ONNX library is needed to build or link.
+ort = { version = "=2.0.0-rc.9", default-features = false, features = ["ndarray", "load-dynamic", "directml"] }
+ort-sys = { version = "=2.0.0-rc.9", default-features = false }
