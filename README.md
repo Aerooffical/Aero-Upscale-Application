@@ -13,9 +13,9 @@ Hello, Aero here, I'm not gonna lie to you this is also vibe coded, no pride no 
 
 ## How to Use:
 1. Make sure **[FFmpeg](https://ffmpeg.org)** (`ffmpeg` and `ffprobe`) is installed and on your Windows `PATH` (`winget install -e --id Gyan.FFmpeg`).
-2. Download **`Aero-Upscale-v1.0.0-Windows-x64.zip`** from the [Releases](../../releases) page, extract it, and run **`aero-upscale.exe`**.
-3. *(Optional — For Neural AI Mode)* Place `onnxruntime.dll` (DirectML) next to `aero-upscale.exe` and drop any Real-ESRGAN `.onnx` model (like `realesrgan-x4plus.onnx`) into the `models/` folder (or select it via **Browse .onnx Model...**).
-4. Drag and drop any `.mp4`, `.mov`, `.mkv`, or `.webm` clip onto the window, pick your target resolution (`2x`, `4x`, `1080p`, or `4K UHD`), tune your restoration sliders, and click **Export Upscaled Video**.
+2. Download **`Aero-Upscale-v1.0.0-Windows-x64.zip`** from the [Releases](../../releases) page, extract the entire folder (keep `onnxruntime.dll` and the `models/` folder next to the executable), and run **`aero-upscale.exe`**.
+3. Drag and drop any `.mp4`, `.mov`, `.mkv`, or `.webm` clip onto the window, pick your target resolution (`2x`, `4x`, `1080p`, or `4K UHD`) and engine (**Real-ESRGAN AI** or **Edge-Sharp Studio**), tune your restoration sliders, and click **Export Upscaled Video**.
+   * **Side Note:** **Real-ESRGAN AI (ONNX)** looks noticeably sharper and cleaner than **Edge-Sharp Studio** tbh—def use ONNX if your GPU supports it, and save **Edge-Sharp Studio** as a fast fallback!
 
 ## DISCLAIMER!
 Version 1.0.0 is free, open-source, and actively evolving as I continue my coding classes. Bugs are to be expected, and it is currently not code-signed, though that may change in the future! Legal disclaimer: I am not copying nor am I claiming that this application is Topaz Video AI or Real-ESRGAN—they are simply used as inspiration and optional open-source model support. With that being said editors, have a nice time on Aero-Upscale, wish y'all a happy new year! to new beginnings my friends!
